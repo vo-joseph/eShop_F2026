@@ -2,9 +2,8 @@
 
 namespace eShop.Basket.API.Repositories;
 
-public interface IBasketRepository
+public interface IBasketRepository : IBasketRemover
 {
     Task<CustomerBasket> GetBasketAsync(string customerId);
     Task<CustomerBasket> UpdateBasketAsync(CustomerBasket basket);
-    Task<bool> DeleteBasketAsync(string id);
 }

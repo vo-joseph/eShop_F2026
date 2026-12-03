@@ -4,7 +4,7 @@ using eShop.Basket.API.IntegrationEvents.EventHandling.Events;
 namespace eShop.Basket.API.IntegrationEvents.EventHandling;
 
 public class OrderStartedIntegrationEventHandler(
-    IBasketRepository repository,
+    IBasketRemover repository,
     ILogger<OrderStartedIntegrationEventHandler> logger) : IIntegrationEventHandler<OrderStartedIntegrationEvent>
 {
     public async Task Handle(OrderStartedIntegrationEvent @event)

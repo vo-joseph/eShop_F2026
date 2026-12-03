@@ -129,7 +129,7 @@ public class BasketServiceTests
     [TestMethod]
     public async Task OrderStartedEventRemovesUsersBasket()
     {
-        var repository = Substitute.For<IBasketRepository>();
+        var repository = Substitute.For<IBasketRemover>();
         var handler = new OrderStartedIntegrationEventHandler(
             repository,
             NullLogger<OrderStartedIntegrationEventHandler>.Instance);
